@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazing Thailand - Landing Page</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <nav id="navbar">
+        <div class="container">
+            <a href="#" class="logo">TourTH</a>
+            <ul>
+                <li><a href="#hero">หน้าแรก</a></li>
+                <li><a href="#services">บริการ</a></li>
+                <li><a href="#packages">แพ็กเกจ</a></li>
+                <li><a href="#contact">ติดต่อเรา</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="hero">
+        <div class="hero-content">
+            <h1>เที่ยวทั่วไทย ไปกับเรา</h1>
+            <p>ค้นพบประสบการณ์ที่ดีที่สุดในประเทศไทย</p>
+            <a href="#packages" class="btn-primary">ดูแพ็กเกจ</a>
+        </div>
+    </header>
+
+    <section id="services" class="container">
+        <h2>บริการของเรา</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fa-solid fa-plane-departure"></i>
+                <h3>จองตั๋วเครื่องบิน</h3>
+                <p>บริการจองตั๋วราคาสุดพิเศษ</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-hotel"></i>
+                <h3>จองที่พัก</h3>
+                <p>โรงแรม รีสอร์ต พูลวิลล่า ครบวงจร</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-map-location-dot"></i>
+                <h3>จัดทริปส่วนตัว</h3>
+                <p>ออกแบบการเดินทางเฉพาะคุณ</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="packages">
+        <div class="container">
+            <h2>แพ็กเกจยอดนิยม</h2>
+            <div id="package-list" class="packages-grid">
+                </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container">
+        <h2>ติดต่อเรา</h2>
+        <form id="contact-form">
+            <input type="text" placeholder="ชื่อ-นามสกุล" required>
+            <input type="email" placeholder="อีเมล" required>
+            <textarea placeholder="ข้อความ..." required></textarea>
+            <button type="submit" class="btn-primary">ส่งข้อความ</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>Copyright &copy; 2025 by Chatdanai Daoruengrum</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
